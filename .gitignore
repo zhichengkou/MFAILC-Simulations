@@ -1,0 +1,26 @@
+# MATLAB generated files
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.mlappinstall
+*.prj
+*.slxc
+*.mexa64
+*.mexw64
+*.mexmaci64
+codegen/
+slprj/
+sccprj/
+
+# Results generated locally
+results/
+figures/
+*.fig
+*.mat
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

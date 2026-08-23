@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the associated publication(s)."
+title: "Data-Robust Model-Free Iterative Learning Control: MATLAB Simulations"
+type: software
+authors:
+  - family-names: "Kou"
+    given-names: "Zhicheng"
+    affiliation: "East China University of Science and Technology"
+version: 0.1.0
+date-released: 2026-08-22
+repository-code: "https://github.com/zhichengkou/MFAILC-Simulations"
+url: "https://zhichengkou.github.io/robust-ilc-research-site/"
+abstract: "Reproducible MATLAB simulations for test-based model-free adaptive iterative learning control and related model-free iterative learning control baselines."
+license: MIT
+keywords:
+  - iterative learning control
+  - model-free adaptive control
+  - event-triggered control
+  - packet dropout
+  - MATLAB
